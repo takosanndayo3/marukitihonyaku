@@ -1,0 +1,31 @@
+{
+    "1559873571143155723": {
+        "next_id": 7,
+        "rules": [
+            {
+                "id": 3,
+                "source_channel_id": 1559873678286524498,
+                "destination_channel_id": 1570050750724182037,
+                "language": "韓国語"
+            },
+            {
+                "id": 4,
+                "source_channel_id": 1559873678286524498,
+                "destination_channel_id": 1574911577847767161,
+                "language": "英語"
+            },
+            {
+                "id": 5,
+                "source_channel_id": 1570050750724182037,
+                "destination_channel_id": 1559873678286524498,
+                "language": "日本語"
+            },
+            {
+                "id": 6,
+                "source_channel_id": 1574911577847767161,
+                "destination_channel_id": 1559873678286524498,
+                "language": "日本語"
+            }
+        ]
+    }
+}
